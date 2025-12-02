@@ -1,0 +1,23 @@
+[
+  {
+    "pergunta": "Quem foi o GRANDE VENCEDOR? (Mencione @Jogador)",
+    "pontos": 30,
+    "multi": false
+  },
+  {
+    "pergunta": "Qual jogador conquistou MAIS TERRITÓRIOS? (Mencione @Jogador)",
+    "pontos": 10,
+    "multi": false
+  },
+  {
+    "type": "combate",
+    "pergunta": "Registre os COMBATES. (Ex: @Luan matou @Joao) ou digite . para pular",
+    "pontosGanhos": 10,
+    "pontosPerdidos": -20
+  },
+  {
+    "multi": true,
+    "pergunta": "Houve ANTI-JOGO? (Mencione @Infrator) ou digite . para pular",
+    "pontos": -20
+  }
+]

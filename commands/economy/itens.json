@@ -1,0 +1,466 @@
+[
+  {
+    "id": "bobo",
+    "nome": "Bucha de Canhão 🤡",
+    "preco": 100,
+    "descricao": "O primeiro a morrer. Cargo de zoeira barato.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "paz",
+    "nome": "Pomba da Paz 🕊️",
+    "preco": 500,
+    "descricao": "Para quem desistiu da guerra e só quer conversar.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "camper",
+    "nome": "Camper ⛺",
+    "preco": 2000,
+    "descricao": "Para quem fica escondido no canto do mapa esperando o inimigo passar.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "ze_lootinho",
+    "nome": "Zé Lootinho 🎒",
+    "preco": 2500,
+    "descricao": "Enquanto o time morre, você está pegando itens no chão.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "stormtrooper",
+    "nome": "Mira de Stormtrooper 🎯",
+    "preco": 3000,
+    "descricao": "Você atira um pente inteiro e não acerta um único tiro.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "batedor",
+    "nome": "Batedor 🔭",
+    "preco": 3500,
+    "descricao": "Você vai na frente para explorar o terreno. Olhos de águia.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "rambo_shopee",
+    "nome": "Rambo da Shopee 🎗️",
+    "preco": 4000,
+    "descricao": "Acha que aguenta o exército inimigo sozinho (Spoiler: Morre em 5s).",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "vip_bronze",
+    "nome": "VIP Bronze 🥉",
+    "preco": 5000,
+    "descricao": "Início da glória. Acesso a salas básicas e cor Bronze.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "general_sofa",
+    "nome": "General de Sofá 🛋️",
+    "preco": 5000,
+    "descricao": "Dá ordens, reclama do time, mas joga sentado comendo salgadinho.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "lagado",
+    "nome": "Guerreiro Lagado 📶",
+    "preco": 5500,
+    "descricao": "Seu boneco teleporta. É bug ou é habilidade suprema?",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "guerrilheiro",
+    "nome": "Guerrilheiro 🌴",
+    "preco": 6000,
+    "descricao": "Especialista em combate na selva e táticas surpresa.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "agente_007",
+    "nome": "Agente 0-0-7 🕵️",
+    "preco": 7000,
+    "descricao": "A lenda: 0 Kills, 0 Assistências, 7 Mortes.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "mercenario",
+    "nome": "Mercenário 💰",
+    "preco": 8000,
+    "descricao": "Você luta por dinheiro, não por bandeiras.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "fogo_amigo",
+    "nome": "Perigo Aliado ⚠️",
+    "preco": 8500,
+    "descricao": "Você é mais perigoso para o seu time do que para os inimigos.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "sabotador",
+    "nome": "Sabotador 🧨",
+    "preco": 9000,
+    "descricao": "Mestre em destruir planos inimigos silenciosamente.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "artilheiro",
+    "nome": "Artilheiro Pesado 💣",
+    "preco": 12000,
+    "descricao": "Você traz as armas grandes. Explosões são sua assinatura.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "vip_prata",
+    "nome": "VIP Prata 🥈",
+    "preco": 15000,
+    "descricao": "Destaque no chat e prioridade no suporte.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "carregador",
+    "nome": "Carregador de Mochila 🎒",
+    "preco": 15000,
+    "descricao": "Suas costas doem de tanto carregar o time ruim nas costas.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "fuzileiro_naval",
+    "nome": "Fuzileiro Naval ⚓",
+    "preco": 18000,
+    "descricao": "Elite da marinha. O primeiro a pisar em terra hostil.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "rei_rage",
+    "nome": "Rei do Rage 🤬",
+    "preco": 18000,
+    "descricao": "Se morrer, culpa o controle, o lag, o jogo, a mãe...",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "cone",
+    "nome": "Cone de Treino 🟠",
+    "preco": 20000,
+    "descricao": "Sua função tática é ficar parado e levar tiro.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "medico",
+    "nome": "Médico de Combate 💉",
+    "preco": 20000,
+    "descricao": "Respeitado por salvar vidas no front.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "kamikaze",
+    "nome": "Kamikaze 💥",
+    "preco": 22000,
+    "descricao": "Você não tem medo de morrer se for para levar o inimigo junto.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "rushador",
+    "nome": "Rusher Sem Cérebro 🏃",
+    "preco": 25000,
+    "descricao": "Corre para a morte sem olhar para os lados. Coragem ou burrice?",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "demolidor",
+    "nome": "Demolidor 🧱",
+    "preco": 28000,
+    "descricao": "Se existe uma parede, você a derruba. Especialista em C4.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "tanque_papel",
+    "nome": "Tanque de Papel 🧻",
+    "preco": 30000,
+    "descricao": "Parece forte e blindado, mas morre com um sopro.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "vip_ouro",
+    "nome": "VIP Ouro 🥇",
+    "preco": 30000,
+    "descricao": "Status máximo, permissão de imagens e cor Ouro.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "paraquedista",
+    "nome": "Paraquedista 🪂",
+    "preco": 35000,
+    "descricao": "Cai do céu direto para o inferno da batalha.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "sniper",
+    "nome": "Sniper de Elite 🎯",
+    "preco": 40000,
+    "descricao": "Um tiro, uma baixa. Cargo de precisão.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "estrategista",
+    "nome": "Estrategista 🧠",
+    "preco": 45000,
+    "descricao": "Você vence com a mente antes de disparar a primeira bala.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "tanque_role",
+    "nome": "Comandante de Tanque 🚜",
+    "preco": 50000,
+    "descricao": "Blindagem pesada. Abre caminho na força bruta.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "diplomata",
+    "nome": "Diplomata 🤝",
+    "preco": 55000,
+    "descricao": "Resolve conflitos na conversa (ou manipula todos eles).",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "piloto",
+    "nome": "Ás dos Céus ✈️",
+    "preco": 65000,
+    "descricao": "Domine os ares com este título de piloto de caça.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "operador_tatico",
+    "nome": "Operador Tático 🕶️",
+    "preco": 70000,
+    "descricao": "Profissional, frio e eficiente. Estilo forças especiais.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "tryhard",
+    "nome": "Tryhard 🥵",
+    "preco": 75000,
+    "descricao": "Você joga a vida. Suar a camisa é pouco para você.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "espiao",
+    "nome": "Agente Secreto 🕵️",
+    "preco": 80000,
+    "descricao": "Ninguém sabe quem você é, mas todos temem.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "fantasma",
+    "nome": "Fantasma 👻",
+    "preco": 90000,
+    "descricao": "Ninguém te vê, ninguém te ouve. Você é um mito.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "barao",
+    "nome": "Barão da Pólvora 🧨",
+    "preco": 100000,
+    "descricao": "Você financia a guerra. Cargo de ostentação.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "capitao_nascimento",
+    "nome": "Capitão Nascimento 💀",
+    "preco": 100000,
+    "descricao": "Pede pra sair! O terror da bandidagem.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "lobo_solitario",
+    "nome": "Lobo Solitário 🐺",
+    "preco": 110000,
+    "descricao": "Não precisa de exército. Você se garante sozinho.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "juggernaut",
+    "nome": "Juggernaut 🛡️",
+    "preco": 130000,
+    "descricao": "Uma fortaleza ambulante. Imparável e blindado.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "renegado",
+    "nome": "Renegado 🚩",
+    "preco": 150000,
+    "descricao": "Você abandonou as regras para criar as suas próprias.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "john_wick",
+    "nome": "John Wick ✏️",
+    "preco": 150000,
+    "descricao": "Matou 3 caras num bar... com um lápis. Respeito máximo.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "predador",
+    "nome": "Predador 🦁",
+    "preco": 180000,
+    "descricao": "O topo da cadeia alimentar. Todos são suas presas.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "exterminador",
+    "nome": "O Exterminador 🤖",
+    "preco": 200000,
+    "descricao": "Hasta la vista, baby. Você é uma máquina de matar.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "ceifador",
+    "nome": "Ceifador 💀",
+    "preco": 220000,
+    "descricao": "A própria morte em campo de batalha.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "nuclear",
+    "nome": "Ameaça Nuclear ☢️",
+    "preco": 250000,
+    "descricao": "PERIGO! Você é uma arma de destruição em massa.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "pay_to_win",
+    "nome": "Pay to Win 💳",
+    "preco": 250000,
+    "descricao": "Habilidade? Não preciso. Eu tenho dinheiro.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "mestre_dados",
+    "nome": "Mestre dos Dados 🎲",
+    "preco": 300000,
+    "descricao": "A sorte não existe, existe o seu comando sobre o acaso.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "senhor_guerra",
+    "nome": "Senhor da Guerra 👹",
+    "preco": 400000,
+    "descricao": "Você não luta guerras, você as cria.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "thano",
+    "nome": "Titã Louco 🟣",
+    "preco": 500000,
+    "descricao": "Com um estalo, você some com metade do servidor.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "veterano",
+    "nome": "Lenda Viva 👴",
+    "preco": 500000,
+    "descricao": "Sobreviveu a todas as guerras. Respeito máximo.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "conquistador",
+    "nome": "Conquistador de Mundos 🌍",
+    "preco": 600000,
+    "descricao": "Seu objetivo é pintar o mapa inteiro da sua cor.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "lenda_guerra",
+    "nome": "Lenda do Tabuleiro 🏆",
+    "preco": 800000,
+    "descricao": "Seu nome será lembrado eternamente nos anais da história.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "imortal",
+    "nome": "O Imortal 🌌",
+    "preco": 1000000,
+    "descricao": "O cargo mais caro do servidor. Só para deuses da economia.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "divindade",
+    "nome": "Divindade da Guerra ⚡",
+    "preco": 1500000,
+    "descricao": "Acima de Generais e Marechais. Você é um Deus.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "admin_fan",
+    "nome": "Patrocinador do Servidor 💎",
+    "preco": 2000000,
+    "descricao": "Cargo supremo para quem zerou a economia.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  },
+  {
+    "id": "chuck_norris",
+    "nome": "Chuck Norris 🤠",
+    "preco": 5000000,
+    "descricao": "Chuck Norris não joga War. O War se rende a Chuck Norris.",
+    "roleId": "CRIAR_CARGO_E_COLOCAR_ID",
+    "tipo": "cargo"
+  }
+]

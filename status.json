@@ -1,0 +1,130 @@
+[
+  {
+    "type": "Competing",
+    "text": "🏆 Liga: {top1} lidera com {top1_pts} pts"
+  },
+  {
+    "type": "Watching",
+    "text": "👀 De olho em {members} soldados no quartel"
+  },
+  {
+    "type": "Playing",
+    "text": "⚔️ War: A Batalha Global começou!"
+  },
+  {
+    "type": "Listening",
+    "text": "🏛️ Hall da Fama: A lenda {lenda}"
+  },
+  {
+    "type": "Watching",
+    "text": "🎖️ Patentes: Você já é Marechal?"
+  },
+  {
+    "type": "Competing",
+    "text": "⚔️ Duelo pelo 2º lugar: {top2} vs {top3}"
+  },
+  {
+    "type": "Playing",
+    "text": "💰 Economia: Use /trabalhar para W$"
+  },
+  {
+    "type": "Listening",
+    "text": "📢 Dúvidas? Abra um /ticket"
+  },
+  {
+    "type": "Watching",
+    "text": "🛡️ Monitorando Anti-Jogo 24h"
+  },
+  {
+    "type": "Playing",
+    "text": "🔫 Roleta Russa: Sorte ou Morte?"
+  },
+  {
+    "type": "Competing",
+    "text": "🥇 Meta: Superar os {top1_pts} pts do líder"
+  },
+  {
+    "type": "Watching",
+    "text": "🌍 Conquistando territórios em {servers} servidores"
+  },
+  {
+    "type": "Playing",
+    "text": "🛍️ /loja: Itens novos de contrabando"
+  },
+  {
+    "type": "Listening",
+    "text": "💣 O som dos canhões no campo de batalha"
+  },
+  {
+    "type": "Watching",
+    "text": "📜 Lendo as regras em /regras_liga"
+  },
+  {
+    "type": "Competing",
+    "text": "🏆 Quem será o próximo {titulo_lenda}?"
+  },
+  {
+    "type": "Playing",
+    "text": "♟️ Estratégia é melhor que sorte!"
+  },
+  {
+    "type": "Watching",
+    "text": "📈 O Ranking está pegando fogo!"
+  },
+  {
+    "type": "Listening",
+    "text": "🎵 Marchas militares no canal de voz"
+  },
+  {
+    "type": "Playing",
+    "text": "💸 /banco: Guarde seu dinheiro!"
+  },
+  {
+    "type": "Competing",
+    "text": "🥉 {top3} está subindo no ranking..."
+  },
+  {
+    "type": "Watching",
+    "text": "👀 Analisando prints de vitória"
+  },
+  {
+    "type": "Playing",
+    "text": "🎲 War Grow: O melhor jogo do mundo"
+  },
+  {
+    "type": "Listening",
+    "text": "📞 Chamados de suporte urgentes"
+  },
+  {
+    "type": "Watching",
+    "text": "🚔 Patrulhando os canais de texto"
+  },
+  {
+    "type": "Competing",
+    "text": "⚔️ Desafie alguém com /duelar"
+  },
+  {
+    "type": "Playing",
+    "text": "🎖️ Subindo de patente para ganhar moral"
+  },
+  {
+    "type": "Watching",
+    "text": "💰 Quem é o mais rico do servidor?"
+  },
+  {
+    "type": "Listening",
+    "text": "👑 As ordens do General {top1}"
+  },
+  {
+    "type": "Playing",
+    "text": "🚀 /airdrop: Caixas caindo do céu!"
+  },
+  {
+    "type": "Competing",
+    "text": "🏆 Temporada atual: Rumo à Glória"
+  },
+  {
+    "type": "Watching",
+    "text": "👀 Você está seguindo as regras?"
+  }
+]
